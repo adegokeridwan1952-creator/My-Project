@@ -1,0 +1,82 @@
+.welcome{
+background-color: greenyellow;
+text-align: center;
+padding: 20px;
+color: white;
+}
+.navigation{
+    text-align: center;
+    padding: 10px;
+    background-color: black;
+    color: white;
+    letter-spacing: 1px;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+/*.navigation span{
+    padding: 10px;
+}*/
+body{
+    background-color: blanchedalmond;
+}
+.AbouttheEvent{
+    background-color: azure;
+    border-radius: 15px;
+    padding: 10px;
+    margin: 10px 80px;
+}
+.event{
+    padding: 10px;
+    background-color: azure;
+    border-radius: 15px;
+    margin: 10px 80px;
+}
+.aboutdevent h2, .event h2, .contact h2{
+    color: red
+   
+} 
+
+table th{
+    background-color: rgb(165, 255, 30);
+    text-align: left;
+
+}
+table{
+    width: 100%;
+    border: 2px solid rgb(185, 185, 77);
+    border-collapse: collapse;
+
+}
+table td{
+    background-color: rgb(168, 223, 77);
+
+}
+table td, th{
+    border: 2px solid rgb(185, 185, 77);
+    padding: 5px;
+}
+.contact{
+    background-color: azure;
+    margin: 10px 80px;
+    padding: 10px;
+    border-radius: 5px;
+}
+form label{
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+}
+form input, textarea, button{
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    margin-bottom: 10px;
+    border-radius: 5px;
+    background-color: rgb(176, 224, 103);
+    border: 2px rgb(168, 223, 87) solid;
+}
+form button:hover{
+    cursor: pointer;
+    background-color: rgb(119, 209, 17);
+}
